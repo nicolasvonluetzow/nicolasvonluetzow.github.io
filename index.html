@@ -105,6 +105,58 @@
           <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
 
+    <tr onmouseout="realrecon_stop()" onmouseover="realrecon_start()">
+      <td style="padding:16px;width:20%;vertical-align:middle">
+        <div class="one">
+          <div class="two" id='realrecon_image'><video  width=100% height=100% muted autoplay loop playsinline>
+          <source src="images/realrecon_animation.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+
+          </video></div>
+          <img src='images/realrecon_image.jpg' width="160">
+        </div>
+        <script type="text/javascript">
+          function realrecon_start() {
+            document.getElementById('realrecon_image').style.opacity = "1";
+          }
+
+          function realrecon_stop() {
+            document.getElementById('realrecon_image').style.opacity = "0";
+          }
+          realrecon_stop()
+        </script>
+      </td>
+      <td style="padding:8px;width:80%;vertical-align:middle">
+        <a href="https://nicolasvonluetzow.github.io/RealRecon/">
+          <span class="papertitle">RealRecon: Learning 3D Reconstruction on Real-World Data</span>
+        </a>
+        <br>
+        <strong>Nicolas von Lützow</strong>,
+        <a href="https://kasothaphie.github.io/">Katharina Schmid</a>,
+        <a href="https://www.niessnerlab.org/members/matthias_niessner/profile.html">Matthias Nießner</a>
+        <br>
+        <em>arXiv</em>, 2026
+        <br>
+        <a href="https://nicolasvonluetzow.github.io/RealRecon/">project page</a>
+        /
+        <a href="https://arxiv.org/abs/2612.06201">arXiv</a>
+        /
+        <a class="bibtex-toggle" onclick="toggleBibtex('realrecon')">bibtex</a>
+        <div class="bibtex-block" id="realrecon_bibtex">
+          <button class="copy-btn" id="realrecon_bibtex_copy" onclick="copyBibtex('realrecon')">copy</button>
+          <pre id="realrecon_bibtex_text">@article{vonluetzow2026realrecon,
+  title={RealRecon: Learning 3D Reconstruction on Real-World Data},
+  author={von L{\"u}tzow, Nicolas and Schmid, Katharina and Nie{\ss}ner, Matthias},
+  journal={arXiv preprint arXiv:2612.06201},
+  year={2026}
+}</pre>
+        </div>
+        <p></p>
+        <p>We train a generative 3D scene reconstruction model on real-world data: a teacher trained on synthetic scenes completes real scans, which supervise a student that reconstructs from posed images. Alongside PBR materials, a baked RGB texture is learned from real images too.
+        </p>
+      </td>
+    </tr>
+
     <tr onmouseout="instancerecon_stop()" onmouseover="instancerecon_start()">
       <td style="padding:16px;width:20%;vertical-align:middle">
         <div class="one">

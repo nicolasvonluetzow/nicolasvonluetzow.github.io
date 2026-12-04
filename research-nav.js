@@ -14,6 +14,7 @@
     var HOME = "https://nicolasvonluetzow.github.io/";
 
     var PAPERS = [
+      { title: "RealRecon", url: "https://nicolasvonluetzow.github.io/RealRecon/" },
       { title: "GaussianGPT", url: "https://nicolasvonluetzow.github.io/GaussianGPT/" },
       { title: "LinPrim", url: "https://nicolasvonluetzow.github.io/LinPrim/" }
     ];
